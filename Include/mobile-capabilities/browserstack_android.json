@@ -1,0 +1,20 @@
+{
+  "platformName": "Android",
+  "platform": "Android",
+  "executionType": "BROWSERSTACK",
+  "automationName": "UiAutomator2",
+  "deviceName": "Samsung Galaxy S23",
+  "platformVersion": "13.0",
+  "app": "${appPath}",
+  "bstack:options": {
+    "userName": "${BROWSERSTACK_USER}",
+    "accessKey": "${BROWSERSTACK_KEY}",
+    "projectName": "Katalon Mobile Demo",
+    "buildName": "${buildName}",
+    "sessionName": "${caseId}_${testName}"
+  },
+  "autoGrantPermissions": true,
+  "newCommandTimeout": 1800,
+  "launchDelaySeconds": 5,
+  "resetApp": false
+}

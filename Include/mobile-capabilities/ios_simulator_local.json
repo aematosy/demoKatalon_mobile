@@ -1,0 +1,16 @@
+{
+  "platformName": "iOS",
+  "platform": "iOS",
+  "executionType": "LOCAL",
+  "automationName": "XCUITest",
+  "deviceName": "iPhone 15",
+  "platformVersion": "17.5",
+  "app": "${appPath}",
+  "appPath": "${appPath}",
+  "bundleId": "${bundleId}",
+  "noReset": false,
+  "fullReset": false,
+  "newCommandTimeout": 1800,
+  "launchDelaySeconds": 5,
+  "resetApp": true
+}

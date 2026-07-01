@@ -1,0 +1,65 @@
+# Katalon
+Reports/
+Libs/
+bin/
+tmp/
+settings/
+Drivers/
+console.properties
+
+# Eclipse / Katalon IDE
+.cache/
+.settings/
+.classpath
+.project
+
+# Generated evidence
+**/error-screenshots/
+**/mobile-error-screenshots/
+**/mobile-step-screenshots/
+**/evidence-docx/
+**/cucumber_report/
+
+# Logs
+*.log
+
+# Generated files
+*.png
+*.jpg
+*.jpeg
+*.docx
+*.pdf
+
+# Java
+*.class
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/.gradle
+
+bin
+
+Reports
+
+Libs
+
+output
+
+!output/.gitkeep
+build
+# iOS resign / unpack temporary folders
+Apps/ipa_check/
+Apps/ipa_check_new/
+Apps/resign/
+
+# Local signing/provisioning files
+Apps/new_profile.plist
+Apps/provision.plist
+Apps/provision_new.plist
+Apps/entitlements.plist
+.classpath
+
+.project
+
+.cache

@@ -1,0 +1,55 @@
+{
+  "ANDROID_EMULATOR_LOCAL": {
+    "platform": "Android",
+    "executionType": "LOCAL",
+    "deviceName": "emulator-5554",
+    "appPath": "Apps/SauceDemoAndroid.apk",
+    "noReset": false,
+    "fullReset": false,
+    "autoGrantPermissions": true
+  },
+  "ANDROID_REAL_LOCAL": {
+    "platform": "Android",
+    "executionType": "LOCAL",
+    "deviceName": "REPLACE_WITH_ADB_DEVICE_ID",
+    "appPath": "Apps/SauceDemoAndroid.apk",
+    "noReset": false,
+    "fullReset": false,
+    "autoGrantPermissions": true
+  },
+  "ANDROID_BROWSERSTACK": {
+    "platform": "Android",
+    "executionType": "BROWSERSTACK",
+    "remoteUrl": "https://hub-cloud.browserstack.com/wd/hub",
+    "browserstackUser": "${BROWSERSTACK_USER}",
+    "browserstackKey": "${BROWSERSTACK_KEY}",
+    "app": "bs://APP_ID",
+    "deviceName": "Samsung Galaxy S23",
+    "osVersion": "13.0",
+    "projectName": "Katalon Mobile Demo",
+    "buildName": "DGDC-R4",
+    "sessionName": "${caseId}_${testName}",
+    "autoGrantPermissions": true
+  },
+  "IOS_SIMULATOR_LOCAL": {
+    "platform": "iOS",
+    "executionType": "LOCAL",
+    "deviceName": "iPhone 15",
+    "appPath": "Apps/SauceDemoIOS.app",
+    "noReset": false,
+    "fullReset": false
+  },
+  "IOS_BROWSERSTACK": {
+    "platform": "iOS",
+    "executionType": "BROWSERSTACK",
+    "remoteUrl": "https://hub-cloud.browserstack.com/wd/hub",
+    "browserstackUser": "${BROWSERSTACK_USER}",
+    "browserstackKey": "${BROWSERSTACK_KEY}",
+    "app": "bs://APP_ID",
+    "deviceName": "iPhone 15",
+    "osVersion": "17",
+    "projectName": "Katalon Mobile Demo",
+    "buildName": "DGDC-R4",
+    "sessionName": "${caseId}_${testName}"
+  }
+}

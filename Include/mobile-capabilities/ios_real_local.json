@@ -1,0 +1,22 @@
+{
+  "executionType": "LOCAL_APPIUM_JSON",
+  "platform": "iOS",
+  "serverUrl": "http://127.0.0.1:4723/",
+  "platformName": "iOS",
+  "appium:automationName": "XCUITest",
+  "appium:deviceName": "iPhone de Adrian",
+  "appium:platformVersion": "26.5.1",
+  "appium:udid": "00008150-000154841132401C",
+  "appium:bundleId": "com.amatos3.mydemo",
+  "appium:noReset": true,
+  "appium:fullReset": false,
+  "appium:autoAcceptAlerts": true,
+  "appium:newCommandTimeout": 60000,
+  "appium:xcodeOrgId": "6UPHT35KHA",
+  "appium:xcodeSigningId": "Apple Development",
+  "appium:useNewWDA": false,
+  "appium:usePrebuiltWDA": true,
+  "appium:showXcodeLog": true,
+  "appium:sendKeyStrategy": "setValue",
+  "appium:connectHardwareKeyboard": false
+}

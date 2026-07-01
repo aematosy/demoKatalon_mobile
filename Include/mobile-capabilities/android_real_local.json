@@ -1,0 +1,22 @@
+{
+  "platformName": "Android",
+  "platform": "Android",
+  "executionType": "LOCAL",
+  "automationName": "UiAutomator2",
+  "deviceName": "${deviceName}",
+  "udid": "${udid}",
+  "app": "${appPath}",
+  "appPath": "${appPath}",
+  "appPackage": "com.saucelabs.mydemoapp.android",
+  "appActivity": "com.saucelabs.mydemoapp.android.view.activities.MainActivity",
+  "appWaitActivity": "*",
+  "autoGrantPermissions": true,
+  "noReset": false,
+  "fullReset": false,
+  "newCommandTimeout": 1800,
+  "uiautomator2ServerLaunchTimeout": 90000,
+  "adbExecTimeout": 60000,
+  "androidInstallTimeout": 120000,
+  "launchDelaySeconds": 3,
+  "resetApp": true
+}

@@ -1,0 +1,19 @@
+{
+  "platformName": "iOS",
+  "platform": "iOS",
+  "executionType": "BROWSERSTACK",
+  "automationName": "XCUITest",
+  "deviceName": "iPhone 15",
+  "platformVersion": "17",
+  "app": "${appPath}",
+  "bstack:options": {
+    "userName": "${BROWSERSTACK_USER}",
+    "accessKey": "${BROWSERSTACK_KEY}",
+    "projectName": "Katalon Mobile Demo",
+    "buildName": "${buildName}",
+    "sessionName": "${caseId}_${testName}"
+  },
+  "newCommandTimeout": 1800,
+  "launchDelaySeconds": 5,
+  "resetApp": false
+}

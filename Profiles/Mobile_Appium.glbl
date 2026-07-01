@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description></description>
+   <name>Mobile_Appium</name>
+   <tag></tag>
+   <defaultProfile>false</defaultProfile>
+   <GlobalVariableEntity>
+      <description>URL del servidor Appium</description>
+      <initValue>'http://127.0.0.1:4723/'</initValue>
+      <name>APPIUM_SERVER_URL</name>
+      <protected>false</protected>
+      <valueType>STRING</valueType>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Base path del servidor Appium</description>
+      <initValue>'/'</initValue>
+      <name>APPIUM_BASE_PATH</name>
+      <protected>false</protected>
+      <valueType>STRING</valueType>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Delay después de lanzar la app (segundos)</description>
+      <initValue>'8'</initValue>
+      <name>APPIUM_LAUNCH_DELAY</name>
+      <protected>false</protected>
+      <valueType>STRING</valueType>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>

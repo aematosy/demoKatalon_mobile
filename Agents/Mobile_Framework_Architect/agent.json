@@ -1,0 +1,10 @@
+{
+  "maxToolCalls" : 5,
+  "autoToolApproval" : false,
+  "disabledServers" : [ ],
+  "mcpServerSettings" : [ {
+    "server" : "katalon-studio",
+    "excludedTools" : [ ],
+    "approvedTools" : [ "listEntityFiles" ]
+  } ]
+}

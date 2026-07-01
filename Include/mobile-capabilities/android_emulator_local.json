@@ -1,0 +1,22 @@
+{
+  "executionType": "LOCAL_APPIUM_JSON",
+  "platform": "Android",
+  "serverUrl": "http://127.0.0.1:4723/",
+  "launchDelaySeconds": 10,
+  "platformName": "Android",
+  "appium:automationName": "UiAutomator2",
+  "appium:deviceName": "Pixel_7",
+  "appium:udid": "emulator-5554",
+  "appium:platformVersion": "14",
+  "appium:app": "${PROJECT_DIR}/Apps/SauceDemoAndroid.apk",
+  "appium:appPackage": "com.saucelabs.mydemoapp.android",
+  "appium:appActivity": "com.saucelabs.mydemoapp.android.view.activities.SplashActivity",
+  "appium:appWaitActivity": "com.saucelabs.mydemoapp.android.view.activities.MainActivity,*",
+  "appium:noReset": false,
+  "appium:fullReset": true,
+  "appium:autoGrantPermissions": true,
+  "appium:newCommandTimeout": 120,
+  "appium:uiautomator2ServerLaunchTimeout": 90000,
+  "appium:adbExecTimeout": 60000,
+  "appium:androidInstallTimeout": 120000
+}
