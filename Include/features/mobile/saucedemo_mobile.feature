@@ -1,6 +1,7 @@
+@e2e
 Feature: SauceDemo Mobile
 
-  @MobileLoginSuccess
+  @MobileLoginSuccess @regresion
   Scenario: Validate successful mobile login
     Given mobile app is started
     When mobile user logs in
